@@ -15,6 +15,7 @@ The Poisson distribution is the discrete probability distribution of the number 
 1.An event can occur any number of times during a time period. 2.Events occur independently. I 3.The rate of occurrence is constant. 4.The probability of an event occurring is proportional to the length of the time period.
 
 Procedure :
+
 <img width="907" height="305" alt="image" src="https://github.com/user-attachments/assets/3131cbab-2a7c-46e0-8b00-68ca8f602f05" />
 
 Program: 
